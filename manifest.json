@@ -1,8 +1,11 @@
 {
   "manifest_version": 3,
   "name": "Doro Runner",
-  "version": "1.0.0",
-  "description": "A cute Doro pet that runs around every page with chat bubble.",
+  "version": "1.0.2",
+  "description": "Doro with popup toggle. Fix re-enable issue by removing duplicate-inject guard and using host check.",
+  "permissions": [
+    "storage"
+  ],
   "icons": {
     "16": "icon16.png",
     "32": "icon32.png",
@@ -14,7 +17,8 @@
       "16": "icon16.png",
       "32": "icon32.png"
     },
-    "default_title": "Doro Runner"
+    "default_title": "Doro Runner",
+    "default_popup": "popup.html"
   },
   "content_scripts": [
     {

@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Doro Runner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{ font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; margin:16px; min-width: 220px; }
+    .row{ display:flex; align-items:center; gap:10px; }
+    .title{ font-weight:600; margin-bottom:8px; }
+    .muted{ color:#6b7280; font-size:12px; margin-top:6px; }
+    label.switch{ position: relative; display:inline-block; width:46px; height:24px; }
+    label.switch input{opacity:0;width:0;height:0;}
+    .slider{ position:absolute; cursor:pointer; top:0; left:0; right:0; bottom:0; background:#cbd5e1; transition:.2s; border-radius:999px;}
+    .slider:before{ position:absolute; content:''; height:18px; width:18px; left:3px; top:3px; background:white; transition:.2s; border-radius:50%; box-shadow:0 1px 3px rgba(0,0,0,.2);}
+    input:checked + .slider{ background:#22c55e; }
+    input:checked + .slider:before{ transform:translateX(22px); }
+  </style>
+</head>
+<body>
+  <div class="title">Doro Runner</div>
+  <div class="row">
+    <label class="switch">
+      <input id="toggle" type="checkbox">
+      <span class="slider"></span>
+    </label>
+    <span id="status">Enabled</span>
+  </div>
+  <div class="muted">Bật/tắt toàn cục. Trang đang mở sẽ cập nhật ngay.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
